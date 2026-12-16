@@ -25,11 +25,12 @@ Get the latest version of the app directly from the **[Releases](https://github.
 1. Download the `.apk` file from the **[Releases](https://github.com/abir040108/MH-Tunnel/releases/tag/v2.)** page.
 2. Open the downloaded file on your Android device.
 3. If prompted, allow **"Install from Unknown Sources"** in your phone's settings.
-
-Developer : Ashikul Islam Abir X M H Rafi
 4. Tap **Install**, open **MH-Tunnel**, and connect!
 
 ---
 
 ### ⚠️ Disclaimer
 This application is intended for educational and privacy protection purposes only. Users are responsible for complying with their local laws and network policies.
+
+
+Developer : Ashikul Islam Abir X M H Rafi
