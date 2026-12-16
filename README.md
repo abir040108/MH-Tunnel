@@ -13,7 +13,7 @@
 ---
 
 ### 📥 Download
-Get the latest version of the app directly from the **[Releases]([https://github.com/abir040108/MH-Tunnel/releases/tag/v2.8])** section.
+Get the latest version of the app directly from the **[Releases](https://github.com/abir040108/MH-Tunnel/releases/tag/v2.8)** section.
 
 * **Latest Version:** `v2.8`
 * **Architecture:** `arm64-v8a`
@@ -22,7 +22,7 @@ Get the latest version of the app directly from the **[Releases]([https://github
 ---
 
 ### 🛠️ How to Install
-1. Download the `.apk` file from the **[Releases]([https://github.com/abir040108/MH-Tunnel/releases/tag/v2.])** page.
+1. Download the `.apk` file from the **[Releases](https://github.com/abir040108/MH-Tunnel/releases/tag/v2.)** page.
 2. Open the downloaded file on your Android device.
 3. If prompted, allow **"Install from Unknown Sources"** in your phone's settings.
 
