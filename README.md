@@ -16,7 +16,7 @@
 Get the latest version of the app directly from the **[Releases](https://github.com/abir040108/MH-Tunnel/releases/tag/v3.0)** section.
 
 * **Latest Version:** `v3.0`
-* **Architecture:** `arm64-v8a and arm-v7a`
+* **Architecture:** `arm64-v8a and arm32-v7a`
 * **Platform:** Android
 
 ---
@@ -28,7 +28,7 @@ Get the latest version of the app directly from the **[Releases](https://github.
 4. Tap **Install**, open **MH-Tunnel**, and connect!
 
 ---
-.
+
 Developer : Ashikul Islam Abir X M H Rafi
 
 ### ⚠️ Disclaimer
